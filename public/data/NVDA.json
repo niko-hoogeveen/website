@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "NVDA",
     "companyName": "NVIDIA Corporation",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-01",
     "researchReportUrl": "/data/reports/NVDA.pdf"
   },
   "priceHistory": [
-    {
-      "date": "2021-11-29",
-      "open": 32.37,
-      "high": 33.41,
-      "low": 32.04,
-      "close": 33.38,
-      "volume": 454964000
-    },
-    {
-      "date": "2021-11-30",
-      "open": 33.17,
-      "high": 33.35,
-      "low": 31.86,
-      "close": 32.68,
-      "volume": 622066470
-    },
     {
       "date": "2021-12-01",
       "open": 33.22,
@@ -10036,15 +10020,23 @@
       "high": 150.37,
       "low": 141.17,
       "close": 149.3,
-      "volume": 366571889
+      "volume": 366571900
     },
     {
       "date": "2026-11-27",
-      "open": 151.94,
+      "open": 151.9,
       "high": 151.98,
       "low": 145.39,
       "close": 150.49,
-      "volume": 180940449
+      "volume": 185759641
+    },
+    {
+      "date": "2026-11-30",
+      "open": 147.32,
+      "high": 153.47,
+      "low": 146.88,
+      "close": 152.55,
+      "volume": 278289756
     }
   ],
   "earnings": [
@@ -10203,14 +10195,14 @@
     ]
   },
   "valuation": {
-    "pe": 16.095187165775403,
-    "forwardPeGrowth": 0.15319872153450384,
-    "evEbitda": 13.201320179945318,
-    "priceToFcf": 24.447411949812402,
-    "peg": 0.12352827957097944,
-    "priceToBook": 13.603953784884462,
-    "priceToSales": 10.024153761535846,
-    "evToSales": 10.049191972515732,
+    "pe": 16.315508021390375,
+    "forwardPeGrowth": 0.15529485546155472,
+    "evEbitda": 13.381577753007258,
+    "priceToFcf": 24.781229407888542,
+    "peg": 0.12521921090140814,
+    "priceToBook": 13.790173100432751,
+    "priceToSales": 10.16137056496972,
+    "evToSales": 10.186408775949609,
     "debtToEquity": 0.1430553576383941,
     "currentRatio": 4.0836997111900075,
     "quickRatio": 3.3529552436489394,
@@ -10218,7 +10210,7 @@
     "returnOnAssets": 0.607907831526003,
     "operatingMargin": 0.6608191660194523,
     "netProfitMargin": 0.6253499794089113,
-    "asOfDate": "2026-11-27"
+    "asOfDate": "2026-12-01"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 2.5,

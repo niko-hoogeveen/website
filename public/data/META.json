@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "META",
     "companyName": "Meta Platforms, Inc.",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-01",
     "researchReportUrl": "undefined"
   },
   "priceHistory": [
-    {
-      "date": "2021-11-29",
-      "open": 336.89,
-      "high": 340.67,
-      "low": 335.31,
-      "close": 338.03,
-      "volume": 16650949
-    },
-    {
-      "date": "2021-11-30",
-      "open": 335,
-      "high": 335.81,
-      "low": 323.43,
-      "close": 324.46,
-      "volume": 25390008
-    },
     {
       "date": "2021-12-01",
       "open": 330.29,
@@ -10040,11 +10024,19 @@
     },
     {
       "date": "2026-11-27",
-      "open": 627.825,
+      "open": 628.39,
       "high": 636.62,
       "low": 620.8,
       "close": 628.96,
-      "volume": 11087057
+      "volume": 11143500
+    },
+    {
+      "date": "2026-11-30",
+      "open": 630.83,
+      "high": 641.85,
+      "low": 621.8,
+      "close": 633.47,
+      "volume": 19145702
     }
   ],
   "earnings": [
@@ -10203,14 +10195,14 @@
     ]
   },
   "valuation": {
-    "pe": 21.18423711687437,
-    "forwardPeGrowth": 0.7951615556437471,
-    "evEbitda": 16.00905554658484,
-    "priceToFcf": 59.63862123863874,
-    "peg": 0.752820205518373,
-    "priceToBook": 5.892762183078426,
-    "priceToSales": 6.654498828622515,
-    "evToSales": 7.072007427297223,
+    "pe": 21.336140114516674,
+    "forwardPeGrowth": 0.8008633150814749,
+    "evEbitda": 16.11707248700459,
+    "priceToFcf": 60.041017331169286,
+    "peg": 0.7582183534560605,
+    "priceToBook": 5.935016630810688,
+    "priceToSales": 6.70221536022549,
+    "evToSales": 7.119723958900198,
     "debtToEquity": 0.41152996115806245,
     "currentRatio": 1.902842360857628,
     "quickRatio": 1.902842360857628,
@@ -10218,7 +10210,7 @@
     "returnOnAssets": 0.15714983835801818,
     "operatingMargin": 0.3285500833999015,
     "netProfitMargin": 0.3114520688556209,
-    "asOfDate": "2026-11-27"
+    "asOfDate": "2026-12-01"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 3,
