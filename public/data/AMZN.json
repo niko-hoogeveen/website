@@ -2,18 +2,10 @@
   "metadata": {
     "ticker": "AMZN",
     "companyName": "Amazon.com, Inc.",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-03",
     "researchReportUrl": "undefined"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-03",
-      "open": 172.75,
-      "high": 173.49,
-      "low": 166.93,
-      "close": 169.49,
-      "volume": 80712000
-    },
     {
       "date": "2021-12-06",
       "open": 169.65,
@@ -10024,11 +10016,19 @@
     },
     {
       "date": "2026-12-01",
-      "open": 254.15,
+      "open": 254.2,
       "high": 262.96,
-      "low": 251.15,
+      "low": 251.11,
       "close": 262.48,
-      "volume": 56612768
+      "volume": 56756432
+    },
+    {
+      "date": "2026-12-02",
+      "open": 264.95,
+      "high": 267,
+      "low": 260.89,
+      "close": 262.47,
+      "volume": 56888508
     }
   ],
   "earnings": [
@@ -10228,14 +10228,14 @@
     ]
   },
   "valuation": {
-    "pe": 20.931419457735245,
-    "forwardPeGrowth": 0.2636755095111398,
-    "evEbitda": 11.838806843463903,
-    "priceToFcf": -65.1366648468822,
-    "peg": 0.28314359153897023,
-    "priceToBook": 4.6186309344345915,
-    "priceToSales": 3.5591004984607286,
-    "evToSales": 3.8301703393921915,
+    "pe": 20.930622009569376,
+    "forwardPeGrowth": 0.26370308255696745,
+    "evEbitda": 11.838387727811844,
+    "priceToFcf": -65.13435888850977,
+    "peg": 0.2831328042945501,
+    "priceToBook": 4.618454973182899,
+    "priceToSales": 3.5589649033487785,
+    "evToSales": 3.830034744280242,
     "debtToEquity": 0.4432016896973766,
     "currentRatio": 0.9888286779697808,
     "quickRatio": 0.8235768386941724,
@@ -10243,7 +10243,7 @@
     "returnOnAssets": 0.10839640016406758,
     "operatingMargin": 0.13087384241117053,
     "netProfitMargin": 0.1690114175721514,
-    "asOfDate": "2026-12-02"
+    "asOfDate": "2026-12-03"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 3,

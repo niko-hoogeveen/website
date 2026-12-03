@@ -2,18 +2,10 @@
   "metadata": {
     "ticker": "META",
     "companyName": "Meta Platforms, Inc.",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-03",
     "researchReportUrl": "undefined"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-03",
-      "open": 313.73,
-      "high": 313.75,
-      "low": 299.5,
-      "close": 306.84,
-      "volume": 27471010
-    },
     {
       "date": "2021-12-06",
       "open": 308.13,
@@ -10028,7 +10020,15 @@
       "high": 652.55,
       "low": 631.79,
       "close": 647.97,
-      "volume": 14909227
+      "volume": 14918225
+    },
+    {
+      "date": "2026-12-02",
+      "open": 651.24,
+      "high": 655.75,
+      "low": 637.71,
+      "close": 646.3,
+      "volume": 12072260
     }
   ],
   "earnings": [
@@ -10187,14 +10187,14 @@
     ]
   },
   "valuation": {
-    "pe": 21.824520040417653,
-    "forwardPeGrowth": 0.8195841116310063,
-    "evEbitda": 16.4643553331397,
-    "priceToFcf": 61.33475199671902,
-    "peg": 0.7755738180007318,
-    "priceToBook": 6.070867959439913,
-    "priceToSales": 6.855627712384162,
-    "evToSales": 7.2731363110588685,
+    "pe": 21.768272145503538,
+    "forwardPeGrowth": 0.8174718140455874,
+    "evEbitda": 16.42435792948562,
+    "priceToFcf": 61.185749452495635,
+    "peg": 0.7735749472566212,
+    "priceToBook": 6.055221634004684,
+    "priceToSales": 6.837958841482242,
+    "evToSales": 7.255467440156949,
     "debtToEquity": 0.41152996115806245,
     "currentRatio": 1.902842360857628,
     "quickRatio": 1.902842360857628,
@@ -10202,7 +10202,7 @@
     "returnOnAssets": 0.15714983835801818,
     "operatingMargin": 0.3285500833999015,
     "netProfitMargin": 0.3114520688556209,
-    "asOfDate": "2026-12-02"
+    "asOfDate": "2026-12-03"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 3,
