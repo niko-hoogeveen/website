@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "META",
     "companyName": "Meta Platforms, Inc.",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-08",
     "researchReportUrl": "undefined"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-06",
-      "open": 308.13,
-      "high": 320.1,
-      "low": 306.34,
-      "close": 317.87,
-      "volume": 21758340
-    },
-    {
-      "date": "2021-12-07",
-      "open": 321.57,
-      "high": 326.54,
-      "low": 321,
-      "close": 322.81,
-      "volume": 18794047
-    },
     {
       "date": "2021-12-08",
       "open": 325,
@@ -10036,15 +10020,23 @@
       "high": 636.97,
       "low": 625,
       "close": 627.51,
-      "volume": 10509152
+      "volume": 10509200
     },
     {
       "date": "2026-12-04",
-      "open": 631.16998,
-      "high": 651.285,
-      "low": 626.5,
-      "close": 628.36,
-      "volume": 9058605
+      "open": 631.17,
+      "high": 651.29,
+      "low": 622.45,
+      "close": 625.7,
+      "volume": 13634138
+    },
+    {
+      "date": "2026-12-07",
+      "open": 638.05,
+      "high": 659.11,
+      "low": 637.32,
+      "close": 650.6,
+      "volume": 15480328
     }
   ],
   "earnings": [
@@ -10203,14 +10195,14 @@
     ]
   },
   "valuation": {
-    "pe": 21.147524418996298,
-    "forwardPeGrowth": 0.7941606496747687,
-    "evEbitda": 15.982949456769418,
-    "priceToFcf": 59.541368081012216,
-    "peg": 0.7515155533560496,
-    "priceToBook": 5.8825499107883665,
-    "priceToSales": 6.642966451803963,
-    "evToSales": 7.06047505047867,
+    "pe": 21.91310205456383,
+    "forwardPeGrowth": 0.822920101257491,
+    "evEbitda": 16.527345256272838,
+    "priceToFcf": 61.56940869815009,
+    "peg": 0.7787217401905583,
+    "priceToBook": 6.09550857973611,
+    "priceToSales": 6.883453539019979,
+    "evToSales": 7.300962137694686,
     "debtToEquity": 0.41152996115806245,
     "currentRatio": 1.902842360857628,
     "quickRatio": 1.902842360857628,
@@ -10218,7 +10210,7 @@
     "returnOnAssets": 0.15714983835801818,
     "operatingMargin": 0.3285500833999015,
     "netProfitMargin": 0.3114520688556209,
-    "asOfDate": "2026-12-04"
+    "asOfDate": "2026-12-08"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 3,

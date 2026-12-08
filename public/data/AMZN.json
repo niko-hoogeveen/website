@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "AMZN",
     "companyName": "Amazon.com, Inc.",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-08",
     "researchReportUrl": "undefined"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-06",
-      "open": 169.65,
-      "high": 173.7,
-      "low": 166.93,
-      "close": 171.37,
-      "volume": 68860000
-    },
-    {
-      "date": "2021-12-07",
-      "open": 174.6,
-      "high": 177.5,
-      "low": 173.33,
-      "close": 176.16,
-      "volume": 66410000
-    },
     {
       "date": "2021-12-08",
       "open": 176.15,
@@ -10036,15 +10020,23 @@
       "high": 260.96,
       "low": 255.18,
       "close": 258.78,
-      "volume": 34739091
+      "volume": 34739100
     },
     {
       "date": "2026-12-04",
-      "open": 255.74,
-      "high": 259.42,
+      "open": 255.93,
+      "high": 259.43,
       "low": 252.33,
-      "close": 255.11,
-      "volume": 22942742
+      "close": 254.52,
+      "volume": 37754870
+    },
+    {
+      "date": "2026-12-07",
+      "open": 255.83,
+      "high": 257.85,
+      "low": 254.15,
+      "close": 255.26,
+      "volume": 28407276
     }
   ],
   "earnings": [
@@ -10244,14 +10236,14 @@
     ]
   },
   "valuation": {
-    "pe": 20.33333333333333,
-    "forwardPeGrowth": 0.25614134949386785,
-    "evEbitda": 11.524469925352134,
-    "priceToFcf": -63.407195082338134,
-    "peg": 0.2750531582238899,
-    "priceToBook": 4.486659995664935,
-    "priceToSales": 3.457404106565261,
-    "evToSales": 3.7284739474967243,
+    "pe": 20.355661881977667,
+    "forwardPeGrowth": 0.25644430366968857,
+    "evEbitda": 11.536205342677075,
+    "priceToFcf": -63.47176290198754,
+    "peg": 0.27535520106765293,
+    "priceToBook": 4.491586910712336,
+    "priceToSales": 3.4612008276329074,
+    "evToSales": 3.7322706685643707,
     "debtToEquity": 0.4432016896973766,
     "currentRatio": 0.9888286779697808,
     "quickRatio": 0.8235768386941724,
@@ -10259,7 +10251,7 @@
     "returnOnAssets": 0.10839640016406758,
     "operatingMargin": 0.13087384241117053,
     "netProfitMargin": 0.1690114175721514,
-    "asOfDate": "2026-12-04"
+    "asOfDate": "2026-12-08"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 3,

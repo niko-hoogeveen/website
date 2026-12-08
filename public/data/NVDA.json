@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "NVDA",
     "companyName": "NVIDIA Corporation",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-08",
     "researchReportUrl": "/data/reports/NVDA.pdf"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-06",
-      "open": 29.88,
-      "high": 30.24,
-      "low": 28.04,
-      "close": 30.04,
-      "volume": 658938450
-    },
-    {
-      "date": "2021-12-07",
-      "open": 30.96,
-      "high": 32.45,
-      "low": 30.65,
-      "close": 32.43,
-      "volume": 593053480
-    },
     {
       "date": "2021-12-08",
       "open": 32,
@@ -10043,8 +10027,16 @@
       "open": 140.05,
       "high": 141.18,
       "low": 136.51,
-      "close": 139.67999,
-      "volume": 249280336
+      "close": 138.81,
+      "volume": 345830899
+    },
+    {
+      "date": "2026-12-07",
+      "open": 129.68,
+      "high": 132.46,
+      "low": 126.54,
+      "close": 130.87,
+      "volume": 325778657
     }
   ],
   "earnings": [
@@ -10203,14 +10195,14 @@
     ]
   },
   "valuation": {
-    "pe": 14.917647058823528,
-    "forwardPeGrowth": 0.1419885332585838,
-    "evEbitda": 12.237467720202458,
-    "priceToFcf": 22.662461822023644,
-    "peg": 0.11449082619815408,
-    "priceToBook": 12.608674821687051,
-    "priceToSales": 9.29077628966272,
-    "evToSales": 9.315482141293563,
+    "pe": 13.996791443850267,
+    "forwardPeGrowth": 0.13290593799364372,
+    "evEbitda": 11.484498052044717,
+    "priceToFcf": 21.268043732601765,
+    "peg": 0.10742338990932337,
+    "priceToBook": 11.830350400876002,
+    "priceToSales": 8.717263623976319,
+    "evToSales": 8.742301834956205,
     "debtToEquity": 0.1430553576383941,
     "currentRatio": 4.0836997111900075,
     "quickRatio": 3.3529552436489394,
@@ -10218,7 +10210,7 @@
     "returnOnAssets": 0.607907831526003,
     "operatingMargin": 0.6608191660194523,
     "netProfitMargin": 0.6253499794089113,
-    "asOfDate": "2026-12-04"
+    "asOfDate": "2026-12-08"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 2.5,
