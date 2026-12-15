@@ -2,34 +2,10 @@
   "metadata": {
     "ticker": "AMZN",
     "companyName": "Amazon.com, Inc.",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-15",
     "researchReportUrl": "undefined"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-13",
-      "open": 172,
-      "high": 172.1,
-      "low": 169.13,
-      "close": 169.57,
-      "volume": 62170000
-    },
-    {
-      "date": "2021-12-14",
-      "open": 167.55,
-      "high": 169.5,
-      "low": 166.44,
-      "close": 169.09,
-      "volume": 55976000
-    },
-    {
-      "date": "2021-12-15",
-      "open": 168.6,
-      "high": 173.6,
-      "low": 165.2,
-      "close": 173.32,
-      "volume": 75794000
-    },
     {
       "date": "2021-12-16",
       "open": 173.37,
@@ -10044,7 +10020,15 @@
       "high": 255.9,
       "low": 250.6,
       "close": 252.39,
-      "volume": 34900862
+      "volume": 36233623
+    },
+    {
+      "date": "2026-12-14",
+      "open": 253.04,
+      "high": 256.49,
+      "low": 250.69,
+      "close": 253.28,
+      "volume": 37732507
     }
   ],
   "earnings": [
@@ -10244,14 +10228,14 @@
     ]
   },
   "valuation": {
-    "pe": 20.126794258373202,
-    "forwardPeGrowth": 0.2533976366935579,
-    "evEbitda": 11.41591915053605,
-    "priceToFcf": -62.80995284910006,
-    "peg": 0.2722592619190822,
-    "priceToBook": 4.44108603147648,
-    "priceToSales": 3.422285030503289,
-    "evToSales": 3.693354871434752,
+    "pe": 20.197767145135565,
+    "forwardPeGrowth": 0.25456003408449773,
+    "evEbitda": 11.453220443569329,
+    "priceToFcf": -63.01518314424635,
+    "peg": 0.27321932667247173,
+    "priceToBook": 4.456746582877146,
+    "priceToSales": 3.434352995466829,
+    "evToSales": 3.7054228363982924,
     "debtToEquity": 0.4432016896973766,
     "currentRatio": 0.9888286779697808,
     "quickRatio": 0.8235768386941724,
@@ -10259,7 +10243,7 @@
     "returnOnAssets": 0.10839640016406758,
     "operatingMargin": 0.13087384241117053,
     "netProfitMargin": 0.1690114175721514,
-    "asOfDate": "2026-12-12"
+    "asOfDate": "2026-12-15"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 3,
