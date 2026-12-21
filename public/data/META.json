@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "META",
     "companyName": "Meta Platforms, Inc.",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-21",
     "researchReportUrl": "undefined"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-20",
-      "open": 329.78,
-      "high": 329.9,
-      "low": 322.53,
-      "close": 325.45,
-      "volume": 17901800
-    },
-    {
-      "date": "2021-12-21",
-      "open": 326.41,
-      "high": 336,
-      "low": 323.75,
-      "close": 334.2,
-      "volume": 16116800
-    },
     {
       "date": "2021-12-22",
       "open": 333.8,
@@ -10040,11 +10024,19 @@
     },
     {
       "date": "2026-12-18",
-      "open": 710.085,
+      "open": 710.76,
       "high": 716.38,
-      "low": 706.7015,
-      "close": 712.435,
-      "volume": 5624718
+      "low": 706.7,
+      "close": 712.46,
+      "volume": 19704090
+    },
+    {
+      "date": "2026-12-21",
+      "open": 725.075,
+      "high": 735.88,
+      "low": 721.45001,
+      "close": 721.78,
+      "volume": 10287034
     }
   ],
   "earnings": [
@@ -10203,14 +10195,14 @@
     ]
   },
   "valuation": {
-    "pe": 24.01818794206804,
-    "forwardPeGrowth": 0.9084421615164605,
-    "evEbitda": 18.02425407583622,
-    "priceToFcf": 67.14585122212915,
-    "peg": 0.8535297770210376,
-    "priceToBook": 6.681074651413803,
-    "priceToSales": 7.5447136776417905,
-    "evToSales": 7.962222276316497,
+    "pe": 24.399123273829577,
+    "forwardPeGrowth": 0.9228503140805979,
+    "evEbitda": 18.29513405262813,
+    "priceToFcf": 68.1549618651658,
+    "peg": 0.8670670034580236,
+    "priceToBook": 6.787038406672884,
+    "priceToSales": 7.664375028194548,
+    "evToSales": 8.081883626869255,
     "debtToEquity": 0.41152996115806245,
     "currentRatio": 1.902842360857628,
     "quickRatio": 1.902842360857628,
@@ -10218,7 +10210,7 @@
     "returnOnAssets": 0.15714983835801818,
     "operatingMargin": 0.3285500833999015,
     "netProfitMargin": 0.3114520688556209,
-    "asOfDate": "2026-12-18"
+    "asOfDate": "2026-12-21"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 3,

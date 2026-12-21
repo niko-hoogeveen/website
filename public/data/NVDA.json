@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "NVDA",
     "companyName": "NVIDIA Corporation",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-21",
     "researchReportUrl": "/data/reports/NVDA.pdf"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-20",
-      "open": 27.31,
-      "high": 28.14,
-      "low": 27.15,
-      "close": 27.72,
-      "volume": 461847000
-    },
-    {
-      "date": "2021-12-21",
-      "open": 28.37,
-      "high": 29.12,
-      "low": 27.4,
-      "close": 29.08,
-      "volume": 524385000
-    },
     {
       "date": "2021-12-22",
       "open": 28.89,
@@ -10040,11 +10024,19 @@
     },
     {
       "date": "2026-12-18",
-      "open": 137.65,
-      "high": 138.05659,
+      "open": 137.69,
+      "high": 141.72,
       "low": 134.57,
-      "close": 137.69,
-      "volume": 127086584
+      "close": 141.22,
+      "volume": 380979974
+    },
+    {
+      "date": "2026-12-21",
+      "open": 145.01,
+      "high": 145.93,
+      "low": 140.2045,
+      "close": 140.97,
+      "volume": 178797329
     }
   ],
   "earnings": [
@@ -10203,14 +10195,14 @@
     ]
   },
   "valuation": {
-    "pe": 14.737957219251337,
-    "forwardPeGrowth": 0.14004421818212995,
-    "evEbitda": 12.023438211564955,
-    "priceToFcf": 22.29820964989275,
-    "peg": 0.11311173215531269,
-    "priceToBook": 12.456797602244006,
-    "priceToSales": 9.140778464101025,
-    "evToSales": 9.165816675080912,
+    "pe": 15.093048128342247,
+    "forwardPeGrowth": 0.14329452559493833,
+    "evEbitda": 12.312334610077007,
+    "priceToFcf": 22.83398588525648,
+    "peg": 0.11583700453888375,
+    "priceToBook": 12.75692709231773,
+    "priceToSales": 9.361012591832107,
+    "evToSales": 9.386050802811996,
     "debtToEquity": 0.1430553576383941,
     "currentRatio": 4.0836997111900075,
     "quickRatio": 3.3529552436489394,
@@ -10218,7 +10210,7 @@
     "returnOnAssets": 0.607907831526003,
     "operatingMargin": 0.6608191660194523,
     "netProfitMargin": 0.6253499794089113,
-    "asOfDate": "2026-12-18"
+    "asOfDate": "2026-12-21"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 2.5,
