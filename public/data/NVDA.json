@@ -2,7 +2,7 @@
   "metadata": {
     "ticker": "NVDA",
     "companyName": "NVIDIA Corporation",
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2026-12-24",
     "researchReportUrl": "/data/reports/NVDA.pdf"
   },
   "priceHistory": [
@@ -10032,11 +10032,19 @@
     },
     {
       "date": "2026-12-23",
-      "open": 133.905,
-      "high": 138.19,
-      "low": 133.6065,
-      "close": 137.87,
-      "volume": 94117216
+      "open": 133.91,
+      "high": 141.33,
+      "low": 133.61,
+      "close": 140.81,
+      "volume": 200505583
+    },
+    {
+      "date": "2026-12-24",
+      "open": 140.03,
+      "high": 143.5684,
+      "low": 139.885,
+      "close": 142.02,
+      "volume": 91872305
     }
   ],
   "earnings": [
@@ -10195,14 +10203,14 @@
     ]
   },
   "valuation": {
-    "pe": 14.750267379679142,
-    "forwardPeGrowth": 0.14004013957926528,
-    "evEbitda": 12.03345346172811,
-    "priceToFcf": 22.316783550627676,
-    "peg": 0.11320621089129924,
-    "priceToBook": 12.467202380505949,
-    "priceToSales": 9.148413380614526,
-    "evToSales": 9.173451591594413,
+    "pe": 15.131017112299464,
+    "forwardPeGrowth": 0.14352872184537951,
+    "evEbitda": 12.343225724700526,
+    "priceToFcf": 22.891275367522173,
+    "peg": 0.11612841110762913,
+    "priceToBook": 12.789019189022971,
+    "priceToSales": 9.384561787041157,
+    "evToSales": 9.409599998021044,
     "debtToEquity": 0.1430553576383941,
     "currentRatio": 4.0836997111900075,
     "quickRatio": 3.3529552436489394,
@@ -10210,7 +10218,7 @@
     "returnOnAssets": 0.607907831526003,
     "operatingMargin": 0.6608191660194523,
     "netProfitMargin": 0.6253499794089113,
-    "asOfDate": "2026-12-23"
+    "asOfDate": "2026-12-24"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 2.5,
