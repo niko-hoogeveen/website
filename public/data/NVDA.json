@@ -2,26 +2,10 @@
   "metadata": {
     "ticker": "NVDA",
     "companyName": "NVIDIA Corporation",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-28",
     "researchReportUrl": "/data/reports/NVDA.pdf"
   },
   "priceHistory": [
-    {
-      "date": "2021-12-27",
-      "open": 29.66,
-      "high": 31.09,
-      "low": 29.64,
-      "close": 30.95,
-      "volume": 403686000
-    },
-    {
-      "date": "2021-12-28",
-      "open": 31.31,
-      "high": 31.33,
-      "low": 30.01,
-      "close": 30.32,
-      "volume": 420591210
-    },
     {
       "date": "2021-12-29",
       "open": 30.27,
@@ -10045,6 +10029,14 @@
       "low": 139.88,
       "close": 141.83,
       "volume": 116821516
+    },
+    {
+      "date": "2026-12-28",
+      "open": 138.66,
+      "high": 142.29,
+      "low": 137.71,
+      "close": 141.85,
+      "volume": 139280600
     }
   ],
   "earnings": [
@@ -10218,7 +10210,7 @@
     "returnOnAssets": 0.607907831526003,
     "operatingMargin": 0.6608191660194523,
     "netProfitMargin": 0.6253499794089113,
-    "asOfDate": "2026-12-25"
+    "asOfDate": "2026-12-28"
   },
   "dcfDefaults": {
     "terminalGrowthRate": 2.5,
